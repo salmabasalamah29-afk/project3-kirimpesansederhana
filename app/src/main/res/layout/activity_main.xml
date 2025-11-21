@@ -16,7 +16,7 @@
         android:layout_alignParentBottom="true"
         android:layout_toLeftOf="@+id/button"
         android:inputType="text"
-        android:hint="Tuliskan komentar anda" />
+        android:hint="Tuliskan pesan anda" />
 
     <Button
         android:id="@+id/button"
